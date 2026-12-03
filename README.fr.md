@@ -70,7 +70,7 @@ HundoHunter a maintenant un serveur Discord ! Partage tes 100 %, demande de l'ai
 <li><b>Garde-robe des Hundos</b> : 9 accessoires à débloquer avec les rangs, les 100 %, les quêtes de la semaine et les <b>événements saisonniers</b> (Halloween, Fête de l'hiver, Floraison du printemps, Vacances d'été).</li>
 <li><b>Onglet Cartes</b> (<code>Ctrl</code> + <code>7</code>) : cartes interactives des objets à collectionner et checklists 100 % pour de nombreux jeux en monde ouvert, plus une recherche de guide en un clic pour tous les autres.</li>
 <li><b>Plus de services d'IA</b> : Anthropic Claude, Groq, OpenRouter, DeepSeek, Mistral, xAI ou un Ollama local, en plus de Gemini et OpenAI.</li>
-<li><b>Nouveaux thèmes</b> : Vieux Dessin Animé (une mer sépia façon années 1930) et Monde de Blocs (un paysage voxel en lancer de rayons). Les thèmes en verre ont été redessinés.</li>
+<li><b>Nouveaux thèmes</b> : Vieux dessin animé (une mer sépia façon années 1930) et Monde de blocs (un paysage voxel en lancer de rayons). Les thèmes en verre ont été redessinés.</li>
 </ul>
 
 <details>
@@ -138,7 +138,7 @@ Du pixel art dessiné à la main, chacun avec une petite histoire qui se répèt
 
 ## 💖 Fais connaissance avec les Hundos
 
-Les Hundos sont les petites filles qui vivent dans les thèmes de HundoHunter. Elles clignent des yeux, se balancent, remuent la queue et **sautent de joie à chaque succès débloqué**. Chacune a sa mission préférée :
+Les Hundos sont les filles anime qui vivent dans les thèmes de HundoHunter. Elles clignent des yeux, se balancent, remuent la queue et **sautent de joie à chaque succès débloqué**. Chacune a sa mission préférée :
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ HundoHunter est gratuit et fait avec amour. S'il t'a aidé à décrocher un hund
 
 HundoHunter est un projet de fan indépendant et **n'est pas affilié à Valve Corporation ni à Steam**. Steam et le logo Steam sont des marques de Valve Corporation. Les données de jeux et de succès proviennent de la Steam Web API.
 
-Les Hundos et toutes les illustrations des thèmes sont des dessins vectoriels originaux créés pour HundoHunter. Police « Press Start 2P » par CodeMan38, SIL Open Font License 1.1. Police « Mr Dafoe » d'Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Icônes de Material Design Icons par Pictogrammers, Apache License 2.0. Les trois thèmes pixel sont du pixel art original dessiné pour HundoHunter.
+Les Hundos et toutes les illustrations des thèmes sont des illustrations originales créées pour HundoHunter. Police « Press Start 2P » par CodeMan38, SIL Open Font License 1.1. Police « Mr Dafoe » d'Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Icônes de Material Design Icons par Pictogrammers, Apache License 2.0. Les trois thèmes pixel sont du pixel art original dessiné pour HundoHunter.
 
 <p align="center">
   Fait avec 💖 par <b>Wavemint</b><br>

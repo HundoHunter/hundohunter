@@ -70,7 +70,7 @@ HundoHunter の Discord サーバーができました！100%を自慢したり�
 <li><b>Hundo のワードローブ</b>：9種類のアクセサリー。ランク、100%、ウィークリークエスト、<b>シーズンイベント</b>（ハロウィン、冬のお祭り、春の花、夏休み）で解放されます。</li>
 <li><b>マップタブ</b>（<code>Ctrl</code> + <code>7</code>）：多くのオープンワールドゲーム向けのインタラクティブな収集物マップと100%チェックリスト。そのほかのゲームもワンクリックで攻略を検索できます。</li>
 <li><b>AI サービスが増えました</b>：Gemini と OpenAI に加えて、Anthropic Claude、Groq、OpenRouter、DeepSeek、Mistral、xAI、ローカルの Ollama。</li>
-<li><b>新しいテーマ</b>：オールドカートゥーン（1930年代風のセピアの海）とブロックワールド（レイトレーシングのボクセル風景）。ガラス系テーマも描き直しました。</li>
+<li><b>新しいテーマ</b>：昔のアニメ（1930年代風のセピアの海）とブロックワールド（レイトレーシングのボクセル風景）。ガラス系テーマも描き直しました。</li>
 </ul>
 
 <details>
@@ -355,7 +355,7 @@ HundoHunter は無料で、愛情を込めて作られています。hundo 達�
 
 HundoHunter は独立したファンプロジェクトであり、**Valve Corporation および Steam とは一切関係ありません**。Steam および Steam ロゴは Valve Corporation の商標です。ゲームと実績のデータは Steam Web API から取得しています。
 
-ハンドたちとすべてのテーマのイラストは、HundoHunter のために描かれたオリジナルのベクター画像です。「Press Start 2P」フォント：CodeMan38、SIL Open Font License 1.1。「Mr Dafoe」フォント：Alejandro Paul (Sudtipos)、SIL Open Font License 1.1。アイコン：Pictogrammers の Material Design Icons、Apache License 2.0。 3つのピクセルテーマは HundoHunter のために描かれたオリジナルのピクセルアートです。
+ハンドたちとすべてのテーマのイラストは、HundoHunter のために描かれたオリジナルのイラストです。「Press Start 2P」フォント：CodeMan38、SIL Open Font License 1.1。「Mr Dafoe」フォント：Alejandro Paul (Sudtipos)、SIL Open Font License 1.1。アイコン：Pictogrammers の Material Design Icons、Apache License 2.0。 3つのピクセルテーマは HundoHunter のために描かれたオリジナルのピクセルアートです。
 
 <p align="center">
   💖 を込めて制作： <b>Wavemint</b><br>

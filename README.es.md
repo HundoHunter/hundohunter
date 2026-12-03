@@ -70,7 +70,7 @@ Y nunca cazas solo. Te presentamos a las **Hundos** 💖
 <li><b>Vestuario de las Hundos</b>: 9 accesorios que se desbloquean con rangos, 100%, misiones semanales y <b>eventos de temporada</b> (Halloween, Festival de Invierno, Flores de Primavera, Vacaciones de Verano).</li>
 <li><b>Pestaña de mapas</b> (<code>Ctrl</code> + <code>7</code>): mapas interactivos de coleccionables y listas para el 100% de muchos juegos de mundo abierto, y búsqueda de guías en un clic para cualquier otro juego.</li>
 <li><b>Más servicios de IA</b>: Anthropic Claude, Groq, OpenRouter, DeepSeek, Mistral, xAI o un Ollama local, además de Gemini y OpenAI.</li>
-<li><b>Temas nuevos</b>: Dibujo Antiguo (un mar sepia al estilo de los años 30) y Mundo de Bloques (un paisaje vóxel con trazado de rayos). Los temas de cristal se redibujaron.</li>
+<li><b>Temas nuevos</b>: Caricatura antigua (un mar sepia al estilo de los años 30) y Mundo de bloques (un paisaje vóxel con trazado de rayos). Los temas de cristal se redibujaron.</li>
 </ul>
 
 <details>
@@ -138,7 +138,7 @@ Pixel art dibujado a mano; cada uno tiene una pequeña historia que se repite ca
 
 ## 💖 Conoce a las Hundos
 
-Las Hundos son las niñas que viven en los temas de HundoHunter. Parpadean, se balancean, mueven la cola y **saltan de alegría cada vez que desbloqueas un logro**. Cada una tiene su tarea favorita:
+Las Hundos son las chicas anime que viven en los temas de HundoHunter. Parpadean, se balancean, mueven la cola y **saltan de alegría cada vez que desbloqueas un logro**. Cada una tiene su tarea favorita:
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ HundoHunter es gratis y está hecho con cariño. Si te ayudó a completar un hun
 
 HundoHunter es un proyecto de fans independiente y **no está afiliado a Valve Corporation ni a Steam**. Steam y el logotipo de Steam son marcas comerciales de Valve Corporation. Los datos de juegos y logros vienen de la Steam Web API.
 
-Las Hundos y todo el arte de los temas son dibujos vectoriales originales hechos para HundoHunter. Fuente "Press Start 2P" de CodeMan38, SIL Open Font License 1.1. Fuente "Mr Dafoe" de Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Iconos de Material Design Icons de Pictogrammers, Apache License 2.0. Los tres temas pixel son pixel art original dibujado para HundoHunter.
+Las Hundos y todo el arte de los temas son ilustraciones originales hechos para HundoHunter. Fuente "Press Start 2P" de CodeMan38, SIL Open Font License 1.1. Fuente "Mr Dafoe" de Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Iconos de Material Design Icons de Pictogrammers, Apache License 2.0. Los tres temas pixel son pixel art original dibujado para HundoHunter.
 
 <p align="center">
   Hecho con 💖 por <b>Wavemint</b><br>

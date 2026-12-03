@@ -138,7 +138,7 @@ Hand-drawn pixel art, each with a little story that loops every few seconds.
 
 ## 💖 Meet the Hundos
 
-The Hundos are the little girls who live in HundoHunter's themes. They blink, sway, wag their tails and **jump for joy every time you unlock an achievement**. Each one has a favorite job:
+The Hundos are the anime girls who live in HundoHunter's themes. They blink, sway, wag their tails and **jump for joy every time you unlock an achievement**. Each one has a favorite job:
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ HundoHunter is free and made with love. If it helped you finish a hundo, you can
 
 HundoHunter is an independent fan project and is **not affiliated with Valve Corporation or Steam**. Steam and the Steam logo are trademarks of Valve Corporation. Game and achievement data come from the Steam Web API.
 
-The Hundos and all theme artwork are original vector drawings made for HundoHunter. "Press Start 2P" font by CodeMan38, SIL Open Font License 1.1. "Mr Dafoe" font by Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Icons from Material Design Icons by Pictogrammers, Apache License 2.0. The three pixel themes are original pixel art drawn for HundoHunter.
+The Hundos and all theme artwork are original artwork made for HundoHunter. "Press Start 2P" font by CodeMan38, SIL Open Font License 1.1. "Mr Dafoe" font by Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Icons from Material Design Icons by Pictogrammers, Apache License 2.0. The three pixel themes are original pixel art drawn for HundoHunter.
 
 <p align="center">
   Made with 💖 by <b>Wavemint</b><br>

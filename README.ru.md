@@ -138,7 +138,7 @@
 
 ## 💖 Знакомьтесь, Хандо
 
-Хандо — маленькие девочки, которые живут в темах HundoHunter. Они моргают, покачиваются, виляют хвостиком и **прыгают от радости каждый раз, когда ты открываешь достижение**. У каждой своя любимая работа:
+Хандо — аниме-девушки, которые живут в темах HundoHunter. Они моргают, покачиваются, виляют хвостиком и **прыгают от радости каждый раз, когда ты открываешь достижение**. У каждой своя любимая работа:
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ HundoHunter бесплатен и сделан с любовью. Если он 
 
 HundoHunter — независимый фанатский проект и **не связан с Valve Corporation или Steam**. Steam и логотип Steam — товарные знаки Valve Corporation. Данные об играх и достижениях берутся из Steam Web API.
 
-Хандо и все рисунки тем — оригинальная векторная графика, созданная для HundoHunter. Шрифт «Press Start 2P»: CodeMan38, SIL Open Font License 1.1. Шрифт «Mr Dafoe»: Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Иконки: Material Design Icons от Pictogrammers, Apache License 2.0. Три пиксельные темы — оригинальный пиксель-арт, нарисованный для HundoHunter.
+Хандо и все рисунки тем — оригинальные иллюстрации, созданные для HundoHunter. Шрифт «Press Start 2P»: CodeMan38, SIL Open Font License 1.1. Шрифт «Mr Dafoe»: Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Иконки: Material Design Icons от Pictogrammers, Apache License 2.0. Три пиксельные темы — оригинальный пиксель-арт, нарисованный для HundoHunter.
 
 <p align="center">
   Сделано с 💖 — <b>Wavemint</b><br>

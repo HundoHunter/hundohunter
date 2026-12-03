@@ -70,7 +70,7 @@ HundoHunter'ın artık bir Discord sunucusu var! %100'lerini paylaş, yardım is
 <li><b>Hundo gardırobu</b>: Hundolar için 9 aksesuar; rütbeler, %100'ler, haftalık görevler ve <b>sezon etkinlikleri</b> (Cadılar Bayramı, Kış Festivali, Bahar Çiçekleri, Yaz Tatili) ile açılıyor.</li>
 <li><b>Haritalar sekmesi</b> (<code>Ctrl</code> + <code>7</code>): birçok açık dünya oyunu için etkileşimli toplanabilir haritaları ve %100 listeleri; diğer her oyun için tek tıkla rehber araması.</li>
 <li><b>Daha fazla yapay zekâ servisi</b>: Gemini ve OpenAI'nin yanında Anthropic Claude, Groq, OpenRouter, DeepSeek, Mistral, xAI ya da yerel Ollama.</li>
-<li><b>Yeni temalar</b>: Eski Çizgi Film (1930'lar tarzı sepya deniz) ve Blok Dünyası (ışın izlemeli voksel manzara). Cam temalar yeniden çizildi.</li>
+<li><b>Yeni temalar</b>: Eski Film (1930'lar tarzı sepya deniz) ve Blok Dünyası (ışın izlemeli voksel manzara). Cam temalar yeniden çizildi.</li>
 </ul>
 
 <details>
@@ -138,7 +138,7 @@ Hepsi elle çizilmiş piksel sanat; her birinde birkaç saniyede bir dönen kü�
 
 ## 💖 Hundolarla tanış
 
-Hundolar, HundoHunter'ın temalarında yaşayan küçük kızlardır. Göz kırparlar, saçlarını savururlar, kuyruk sallarlar ve **her başarım açtığında sevinçten zıplarlar**. Her birinin en sevdiği bir görevi var:
+Hundolar, HundoHunter'ın temalarında yaşayan anime kızlarıdır. Göz kırparlar, saçlarını savururlar, kuyruk sallarlar ve **her başarım açtığında sevinçten zıplarlar**. Her birinin en sevdiği bir görevi var:
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ HundoHunter ücretsiz ve sevgiyle yapıldı. Bir hundoyu bitirmene yardım ettiy
 
 HundoHunter bağımsız bir hayran projesidir; **Valve Corporation veya Steam ile bağlantısı yoktur**. Steam ve Steam logosu Valve Corporation'ın ticari markalarıdır. Oyun ve başarım verileri Steam Web API üzerinden alınır.
 
-Hundolar ve tüm tema çizimleri HundoHunter için yapılmış özgün vektör çizimlerdir. "Press Start 2P" yazı tipi: CodeMan38, SIL Open Font License 1.1. "Mr Dafoe" yazı tipi: Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Simgeler: Pictogrammers'ın Material Design Icons seti, Apache License 2.0. Üç piksel tema, HundoHunter için çizilmiş özgün piksel sanattır.
+Hundolar ve tüm tema çizimleri HundoHunter için yapılmış özgün çizimlerdir. "Press Start 2P" yazı tipi: CodeMan38, SIL Open Font License 1.1. "Mr Dafoe" yazı tipi: Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Simgeler: Pictogrammers'ın Material Design Icons seti, Apache License 2.0. Üç piksel tema, HundoHunter için çizilmiş özgün piksel sanattır.
 
 <p align="center">
   💖 ile yapan: <b>Wavemint</b><br>

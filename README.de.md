@@ -138,7 +138,7 @@ Handgezeichnete Pixel-Art, jedes mit einer kleinen Geschichte, die sich alle paa
 
 ## 💖 Lerne die Hundos kennen
 
-Die Hundos sind die kleinen Mädchen, die in den Themes von HundoHunter wohnen. Sie blinzeln, wiegen sich, wedeln mit dem Schwanz und **springen vor Freude, jedes Mal wenn du einen Erfolg freischaltest**. Jede hat ihre Lieblingsaufgabe:
+Die Hundos sind die Anime-Mädchen, die in den Themes von HundoHunter wohnen. Sie blinzeln, wiegen sich, wedeln mit dem Schwanz und **springen vor Freude, jedes Mal wenn du einen Erfolg freischaltest**. Jede hat ihre Lieblingsaufgabe:
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ HundoHunter ist kostenlos und mit Liebe gemacht. Wenn es dir zu einem Hundo verh
 
 HundoHunter ist ein unabhängiges Fanprojekt und **nicht mit der Valve Corporation oder Steam verbunden**. Steam und das Steam-Logo sind Marken der Valve Corporation. Spiel- und Erfolgsdaten stammen aus der Steam Web API.
 
-Die Hundos und alle Theme-Grafiken sind originale Vektorzeichnungen für HundoHunter. Schriftart „Press Start 2P“ von CodeMan38, SIL Open Font License 1.1. Schriftart „Mr Dafoe“ von Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Icons aus Material Design Icons von Pictogrammers, Apache License 2.0. Die drei Pixel-Themes sind originale Pixel-Art, gezeichnet für HundoHunter.
+Die Hundos und alle Theme-Grafiken sind originale Illustrationen für HundoHunter. Schriftart „Press Start 2P“ von CodeMan38, SIL Open Font License 1.1. Schriftart „Mr Dafoe“ von Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Icons aus Material Design Icons von Pictogrammers, Apache License 2.0. Die drei Pixel-Themes sind originale Pixel-Art, gezeichnet für HundoHunter.
 
 <p align="center">
   Mit 💖 gemacht von <b>Wavemint</b><br>

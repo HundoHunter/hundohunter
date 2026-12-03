@@ -138,7 +138,7 @@ HundoHunter 现在有 Discord 服务器啦！分享你的 100%、寻求帮助、
 
 ## 💖 认识 Hundo 们
 
-Hundo 们是住在 HundoHunter 主题里的小女孩。她们会眨眼、摇摆、摇尾巴，**每当你解锁成就时都会开心地跳起来**。每个人都有自己最喜欢的工作：
+Hundo 们是住在 HundoHunter 主题里的动漫女孩。她们会眨眼、摇摆、摇尾巴，**每当你解锁成就时都会开心地跳起来**。每个人都有自己最喜欢的工作：
 
 <table>
 <tr>
@@ -355,7 +355,7 @@ HundoHunter 免费且用心制作。如果它帮你拿下了一个 hundo，可�
 
 HundoHunter 是一个独立的粉丝项目，**与 Valve Corporation 或 Steam 无关**。Steam 及 Steam 标志是 Valve Corporation 的商标。游戏和成就数据来自 Steam Web API。
 
-Hundo 们和所有主题图画都是为 HundoHunter 原创的矢量图。“Press Start 2P”字体：CodeMan38，SIL Open Font License 1.1。“Mr Dafoe”字体：Alejandro Paul (Sudtipos)，SIL Open Font License 1.1。图标来自 Pictogrammers 的 Material Design Icons，Apache License 2.0。 三款像素主题均为专为 HundoHunter 绘制的原创像素画。
+Hundo 们和所有主题图画都是为 HundoHunter 原创的插画。“Press Start 2P”字体：CodeMan38，SIL Open Font License 1.1。“Mr Dafoe”字体：Alejandro Paul (Sudtipos)，SIL Open Font License 1.1。图标来自 Pictogrammers 的 Material Design Icons，Apache License 2.0。 三款像素主题均为专为 HundoHunter 绘制的原创像素画。
 
 <p align="center">
   用 💖 制作： <b>Wavemint</b><br>
