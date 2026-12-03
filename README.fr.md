@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/download-v4.2.0-ff7aa8?style=for-the-badge" alt="download"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/download-v4.3.0-ff7aa8?style=for-the-badge" alt="download"></a>
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-3ce0d0?style=for-the-badge" alt="Windows | Linux | macOS">
   <img src="https://img.shields.io/badge/Steam-achievements-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam">
   <img src="https://img.shields.io/badge/languages-12-b48cff?style=for-the-badge" alt="12">
-  <img src="https://img.shields.io/badge/35%20th%C3%A8mes-ffb86b?style=for-the-badge" alt="35">
+  <img src="https://img.shields.io/badge/40%2B%20th%C3%A8mes-ffb86b?style=for-the-badge" alt="40+">
 </p>
 
 <p align="center">
@@ -28,7 +29,52 @@ Et tu ne chasses jamais seul. Voici les **Hundos** 💖
   <img src="docs/hundos/group.png" alt="Hundos" width="100%">
 </p>
 
-## 🆕 Nouveautés de la v4.2
+## 🆕 Nouveautés de la v4.3
+
+<h3>🏅 QG du chasseur et vitrine à trophées</h3>
+
+<p align="center">
+  <img src="docs/img/cabinet_en.png" alt="Trophy cabinet" width="100%">
+</p>
+
+<ul>
+<li><b>QG du chasseur</b> : rang, Wrapped, événement saisonnier, quête de la semaine, duels, planificateur, badges, garde-robe et carte de chaleur annuelle, réunis dans un onglet de la grande fenêtre.</li>
+<li><b>Vitrine à trophées</b> : chaque jeu à 100 % a son propre socle éclairé, à la couleur du succès le plus rare du jeu. Trie par date, rareté ou nom, clique sur un trophée pour voir la capture de ce moment et enregistre toute la vitrine en image.</li>
+</ul>
+
+<h3>🛡 Anti-triche</h3>
+
+<table>
+<tr>
+<td width="58%" valign="top"><img src="docs/img/cheat_en.png" alt="Cheat protection" width="100%"></td>
+<td valign="top">Une vraie chasse s'étale sur des heures et des jours. Si presque tous les succès d'un jeu ont été débloqués en quelques minutes (outils de déblocage de succès), ce jeu ne compte plus dans ton score, tes 100 %, tes badges, tes séries ni ton Wrapped, et la même règle s'applique à tes amis. La page du jeu, la liste des jeux, la bibliothèque et le HUD affichent une note ⚠ pour que tu saches pourquoi.</td>
+</tr>
+</table>
+
+<h3>💬 Rejoins notre Discord</h3>
+
+HundoHunter a maintenant un serveur Discord ! Partage tes 100 %, demande de l'aide, signale des bugs et sois le premier informé des nouvelles versions. Rejoins-le en un clic depuis <b>Paramètres → Communauté</b>, ou directement ici :
+
+<p align="center">
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Rejoindre_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+<h3>✨ Et aussi</h3>
+
+<ul>
+<li><b>Compléter la série</b> : clique sur un jeu pour voir le reste de sa série, avec ta progression ou le prix actuel en boutique.</li>
+<li><b>À quoi jouer ce soir ?</b> Choisis 1 à 3 heures et obtiens un plan des succès que tu peux décrocher à ton rythme. L'onglet <b>Backlog</b> trie les jeux selon le temps restant jusqu'au 100 %.</li>
+<li><b>Compteur de farm</b> pour les succès à progression (comme 32/50) : la progression de la session et environ combien de temps il reste.</li>
+<li><b>Duels entre amis</b> : une course aux succès de 7 jours sur un jeu. Les scores des amis couvrent désormais tous leurs jeux, jusqu'à 250 amis.</li>
+<li><b>Prédictions Twitch</b> : « L'objectif tombera-t-il pendant ce live ? » Les spectateurs votent avec <code>!yes</code> / <code>!no</code>, en direct sur l'overlay OBS.</li>
+<li><b>Garde-robe des Hundos</b> : 9 accessoires à débloquer avec les rangs, les 100 %, les quêtes de la semaine et les <b>événements saisonniers</b> (Halloween, Fête de l'hiver, Floraison du printemps, Vacances d'été).</li>
+<li><b>Onglet Cartes</b> (<code>Ctrl</code> + <code>7</code>) : cartes interactives des objets à collectionner et checklists 100 % pour de nombreux jeux en monde ouvert, plus une recherche de guide en un clic pour tous les autres.</li>
+<li><b>Plus de services d'IA</b> : Anthropic Claude, Groq, OpenRouter, DeepSeek, Mistral, xAI ou un Ollama local, en plus de Gemini et OpenAI.</li>
+<li><b>Nouveaux thèmes</b> : Vieux Dessin Animé (une mer sépia façon années 1930) et Monde de Blocs (un paysage voxel en lancer de rayons). Les thèmes en verre ont été redessinés.</li>
+</ul>
+
+<details>
+<summary><b>Avant : ce qu'apportait la v4.2</b></summary>
 
 <h3>🎁 Ton année, ton rang</h3>
 
@@ -75,6 +121,8 @@ Et tu ne chasses jamais seul. Voici les **Hundos** 💖
 <li>Une toute nouvelle <b>animation d'ouverture</b> : une vague translucide apporte les trophées et écrit le nom. Les animations tournent à <b>60 fps</b>, avec une fine barre de défilement aux couleurs du thème.</li>
 <li><b>Mise à jour en un clic</b> depuis les paramètres et animations plus fluides dans tous les thèmes.</li>
 </ul>
+
+</details>
 
 ## 🕹️ Trois nouveaux thèmes pixel
 
@@ -202,7 +250,7 @@ Chaque succès reçoit un niveau selon la proportion de joueurs qui l'ont déblo
 
 Termine un jeu à 100 % pour un **bonus de +50**. Grimpe les rangs : Débutant → Chasseur de bronze → Chasseur d'argent → Chasseur d'or → Maître saphir → Maître diamant → **Légende**.
 
-## 🎨 35 thèmes (et quelques secrets)
+## 🎨 40+ thèmes (et quelques secrets)
 
 La plupart des thèmes sont animés. Les Hundos vivent dans **Neko**, **Clair de Lune**, **Rythme Néon** et **Princesse Gothique**, et elles ont aussi des amis mascottes. Tu peux même mettre **ta propre image de fond**, avec un thème ou toute seule.
 
@@ -216,8 +264,8 @@ La plupart des thèmes sont animés. Les Hundos vivent dans **Neko**, **Clair de
 
 1. 🪟 **Windows:** Télécharge **HundoHunter.zip** depuis la [dernière version](../../releases/latest) et décompresse-le où tu veux.
 2. Lance `HundoHunter.exe`. Rien d'autre à installer : c'est un seul fichier avec .NET inclus.<br>*Windows peut afficher « Windows a protégé votre ordinateur » car l'appli n'est pas signée. Clique sur **Informations complémentaires → Exécuter quand même**.*
-   - 🐧 **Linux :** télécharge `HundoHunter-4.2.0-linux-x64.tar.gz`, décompresse-le et lance `./install.sh` (ajoute HundoHunter au menu des applications). Fonctionne au mieux dans une session X11 ; sous Wayland, les raccourcis et le mode toujours au premier plan dépendent de ton bureau.
-   - 🍎 **macOS :** télécharge le zip pour ton Mac (`AppleSilicon` pour M1–M4, `Intel` pour les Mac plus anciens), décompresse-le et déplace `HundoHunter.app` dans Applications. L'appli n'est pas signée : la première fois, fais un clic droit et choisis **Ouvrir**.
+   - 🐧 **Linux :** télécharge `HundoHunter-4.3.0-linux-x64.tar.gz`, décompresse-le et lance `./install.sh` (ajoute HundoHunter au menu des applications). Fonctionne au mieux dans une session X11 ; sous Wayland, les raccourcis et le mode toujours au premier plan dépendent de ton bureau.
+   - 🍎 **macOS :** télécharge le zip pour ton Mac (`AppleSilicon` pour M1–M4, `Intel` pour les Mac plus anciens), décompresse-le et déplace `HundoHunter.app` dans Applications. L'appli n'est pas signée : la première fois, fais un clic droit et choisis **Ouvrir**. Si macOS indique que l'app est endommagée ou ne peut pas être ouverte, ouvre le Terminal et lance une fois <code>xattr -cr /Applications/HundoHunter.app</code>.
    - 🎮 **Steam Deck :** utilise la version Linux. En mode Jeu, le petit HUD s'affiche par-dessus le jeu et se montre ou se cache à la manette. La grande fenêtre n'est pas disponible sur Steam Deck.
 3. Obtiens une **clé Steam Web API** gratuite sur <https://steamcommunity.com/dev/apikey> (n'importe quel nom de domaine, par ex. `localhost`) et colle-la dans les paramètres.
 4. Ajoute ton compte : colle le lien de ton profil Steam, ton URL personnalisée ou ton Steam ID à 17 chiffres.
@@ -262,6 +310,17 @@ Tous les raccourcis se modifient dans les paramètres. Le mode compact et l'actu
 | La fenêtre a disparu | Appuie sur `Ctrl` + `H` ou clique sur l'icône de la barre des tâches. |
 | La page téléphone ne s'ouvre pas | Le téléphone doit être sur le même Wi-Fi ; autorise HundoHunter dans le pare-feu (réseaux privés). |
 | Les posts Discord n'apparaissent pas | Utilise <b>Envoyer un test</b> dans les paramètres ; vérifie que l'URL du webhook est complète et que le salon existe. |
+
+
+## 💬 Discord
+
+<p align="center"><img src="docs/hundos/moon_head.png" height="56"></p>
+
+Viens traîner avec d'autres chasseurs (et les Hundos). Astuces, 100 % à montrer, rapports de bugs et nouvelles des versions.
+
+<p align="center">
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Rejoindre_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
 
 ## 💝 Soutenir HundoHunter
 
