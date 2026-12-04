@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/download-v4.2.0-ff7aa8?style=for-the-badge" alt="download"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/download-v4.3.0-ff7aa8?style=for-the-badge" alt="download"></a>
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-3ce0d0?style=for-the-badge" alt="Windows | Linux | macOS">
   <img src="https://img.shields.io/badge/Steam-achievements-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam">
   <img src="https://img.shields.io/badge/languages-12-b48cff?style=for-the-badge" alt="12">
-  <img src="https://img.shields.io/badge/35%20tema-ffb86b?style=for-the-badge" alt="35">
+  <img src="https://img.shields.io/badge/40%2B%20tema-ffb86b?style=for-the-badge" alt="40+">
 </p>
 
 <p align="center">
@@ -28,7 +29,52 @@
   <img src="docs/hundos/group.png" alt="Hundos" width="100%">
 </p>
 
-## 🆕 v4.2'de neler yeni
+## 🆕 v4.3'te neler yeni
+
+<h3>🏅 Avcı merkezi ve kupa vitrini</h3>
+
+<p align="center">
+  <img src="docs/img/cabinet_tr.png" alt="Trophy cabinet" width="100%">
+</p>
+
+<ul>
+<li><b>Avcı merkezi</b>: rütbe, Wrapped, sezon etkinliği, haftalık görev, düellolar, planlayıcı, rozetler, gardırop ve yıllık ısı haritası, büyük pencerede tek sekmede.</li>
+<li><b>Kupa vitrini</b>: her %100 kendi ışıklı kaidesinde duruyor; kupanın rengi oyunun en nadir başarımına göre. Tarihe, nadirliğe ya da ada göre sırala, o anın ekran görüntüsünü görmek için kupaya tıkla, bütün vitrini resim olarak kaydet.</li>
+</ul>
+
+<h3>🛡 Hile koruması</h3>
+
+<table>
+<tr>
+<td width="58%" valign="top"><img src="docs/img/cheat_tr.png" alt="Cheat protection" width="100%"></td>
+<td valign="top">Gerçek avcılık saatlere ve günlere yayılır. Bir oyunun başarımlarının neredeyse hepsi birkaç dakika içinde açıldıysa (başarım açma araçları), o oyun artık puana, %100 sayısına, rozetlere, serilere ve Wrapped'e katılmaz; aynı kural arkadaşların için de geçerli. Oyunun sayfası, oyun listesi, kütüphane ve HUD nedenini ⚠ notuyla gösterir.</td>
+</tr>
+</table>
+
+<h3>💬 Discord sunucumuza katıl</h3>
+
+HundoHunter'ın artık bir Discord sunucusu var! %100'lerini paylaş, yardım iste, hata bildir ve yeni sürümleri ilk sen duy. <b>Ayarlar → Topluluk</b>'tan tek tıkla katılabilir ya da hemen buradan girebilirsin:
+
+<p align="center">
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Discord%27a_kat%C4%B1l-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+<h3>✨ Ayrıca</h3>
+
+<ul>
+<li><b>Seriyi tamamla</b>: bir oyuna tıkla, serinin diğer oyunlarını ilerlemenle ya da güncel mağaza fiyatıyla gör.</li>
+<li><b>Bu akşam ne oynasam?</b> 1–3 saat seç, kendi hızına göre alabileceğin başarımların planı çıksın. <b>Backlog</b> sekmesi oyunları %100'e kalan süreye göre sıralar.</li>
+<li>İlerleme başarımları (32/50 gibi) için <b>grind sayacı</b>: bu oturumdaki ilerleme ve yaklaşık ne kadar kaldığı.</li>
+<li><b>Arkadaş düelloları</b>: tek oyunda 7 günlük başarım yarışı. Arkadaş puanları artık arkadaşlarının oynadığı bütün oyunları kapsıyor, 250 arkadaşa kadar.</li>
+<li><b>Twitch tahminleri</b>: "Hedef bu yayında açılacak mı?" İzleyiciler <code>!evet</code> / <code>!hayir</code> ile oy veriyor, OBS katmanında canlı.</li>
+<li><b>Hundo gardırobu</b>: Hundolar için 9 aksesuar; rütbeler, %100'ler, haftalık görevler ve <b>sezon etkinlikleri</b> (Cadılar Bayramı, Kış Festivali, Bahar Çiçekleri, Yaz Tatili) ile açılıyor.</li>
+<li><b>Haritalar sekmesi</b> (<code>Ctrl</code> + <code>7</code>): birçok açık dünya oyunu için etkileşimli toplanabilir haritaları ve %100 listeleri; diğer her oyun için tek tıkla rehber araması.</li>
+<li><b>Daha fazla yapay zekâ servisi</b>: Gemini ve OpenAI'nin yanında Anthropic Claude, Groq, OpenRouter, DeepSeek, Mistral, xAI ya da yerel Ollama.</li>
+<li><b>Yeni temalar</b>: Eski Film (1930'lar tarzı sepya deniz) ve Blok Dünyası (ışın izlemeli voksel manzara). Cam temalar yeniden çizildi.</li>
+</ul>
+
+<details>
+<summary><b>Önceki: v4.2'de gelenler</b></summary>
 
 <h3>🎁 Senin yılın, senin rütben</h3>
 
@@ -76,6 +122,8 @@
 <li>Ayarlar'dan <b>tek tıkla güncelleme</b> ve tüm temalarda daha akıcı animasyonlar.</li>
 </ul>
 
+</details>
+
 ## 🕹️ Üç yeni piksel tema
 
 Hepsi elle çizilmiş piksel sanat; her birinde birkaç saniyede bir dönen küçük bir hikâye var.
@@ -90,7 +138,7 @@ Hepsi elle çizilmiş piksel sanat; her birinde birkaç saniyede bir dönen kü�
 
 ## 💖 Hundolarla tanış
 
-Hundolar, HundoHunter'ın temalarında yaşayan küçük kızlardır. Göz kırparlar, saçlarını savururlar, kuyruk sallarlar ve **her başarım açtığında sevinçten zıplarlar**. Her birinin en sevdiği bir görevi var:
+Hundolar, HundoHunter'ın temalarında yaşayan anime kızlarıdır. Göz kırparlar, saçlarını savururlar, kuyruk sallarlar ve **her başarım açtığında sevinçten zıplarlar**. Her birinin en sevdiği bir görevi var:
 
 <table>
 <tr>
@@ -119,6 +167,18 @@ Hundolar, HundoHunter'ın temalarında yaşayan küçük kızlardır. Göz kırp
 <td>
 <b>Koruyucu.</b> <b>Kaçırılabilir başarımlar</b> için iş işten geçmeden uyarır (yapay zekâ destekli tespit) ve <b>gizli başarımları bulanık</b> tutar; hiçbir sürpriz bozulmaz.
 <br><br><i>"Dikkat et. Bu bölümden çıkarsan o kupa sonsuza dek gider."</i>
+</td>
+</tr>
+</table>
+
+Ve en yeni Hundo, Woof temasından:
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>Sadık dost.</b> Frank <b>arkadaşlarına</b> göz kulak olur: puanları, %100'leri ve onlarla başlattığın <b>düellolar</b>. Tanıdığın biri nadir bir başarım açınca kulaklarını ilk o diker.
+<br><br><i>"Hav! Arkadaşın az önce elmas kupa aldı... düello?"</i>
 </td>
 </tr>
 </table>
@@ -202,7 +262,7 @@ Her başarım, oyuncuların yüzde kaçının açtığına göre bir kupa seviye
 
 Bir oyunu %100 bitirirsen **+50 bonus**. Rütbe atla: Çaylak → Bronz Avcı → Gümüş Avcı → Altın Avcı → Safir Usta → Elmas Usta → **Efsane**.
 
-## 🎨 35 tema (ve birkaç sır)
+## 🎨 40+ tema (ve birkaç sır)
 
 Temaların çoğu hareketli. Hundolar **Kedi Kız**, **Ay Işığı**, **Neon Ritim** ve **Gotik Prenses** temalarında yaşıyor, maskot arkadaşları da var. Hatta **kendi arka plan resmini** de koyabilirsin: temayla birlikte ya da tek başına.
 
@@ -216,8 +276,8 @@ Temaların çoğu hareketli. Hundolar **Kedi Kız**, **Ay Işığı**, **Neon Ri
 
 1. 🪟 **Windows:** [Son sürümden](../../releases/latest) **HundoHunter.zip** dosyasını indir ve istediğin yere çıkar.
 2. `HundoHunter.exe`'yi çalıştır. Başka bir şey kurmana gerek yok: .NET dahil her şey tek dosyanın içinde.<br>*Uygulama imzasız olduğu için Windows "Bilgisayarınız korundu" diyebilir. **Ek bilgi → Yine de çalıştır**'a bas.*
-   - 🐧 **Linux:** `HundoHunter-4.2.0-linux-x64.tar.gz` dosyasını indir, çıkar ve `./install.sh` çalıştır (HundoHunter uygulama menüne eklenir). En iyi X11 oturumunda çalışır; Wayland'de kısayollar ve en üstte kalma masaüstüne göre değişir.
-   - 🍎 **macOS:** Mac'ine uygun zip'i indir (M1–M4 için `AppleSilicon`, eski Mac'ler için `Intel`), çıkar ve `HundoHunter.app`'i Uygulamalar'a taşı. Uygulama imzasız olduğu için ilk seferde sağ tıklayıp **Aç**'ı seç.
+   - 🐧 **Linux:** `HundoHunter-4.3.0-linux-x64.tar.gz` dosyasını indir, çıkar ve `./install.sh` çalıştır (HundoHunter uygulama menüne eklenir). En iyi X11 oturumunda çalışır; Wayland'de kısayollar ve en üstte kalma masaüstüne göre değişir.
+   - 🍎 **macOS:** Mac'ine uygun zip'i indir (M1–M4 için `AppleSilicon`, eski Mac'ler için `Intel`), çıkar ve `HundoHunter.app`'i Uygulamalar'a taşı. Uygulama imzasız olduğu için ilk seferde sağ tıklayıp **Aç**'ı seç. macOS uygulamanın hasarlı olduğunu ya da açılamadığını söylerse Terminal'i açıp bir kez <code>xattr -cr /Applications/HundoHunter.app</code> komutunu çalıştır.
    - 🎮 **Steam Deck:** Linux sürümünü kullan. Oyun Modu'nda küçük HUD oyunun üstünde görünür ve kumandayla açılıp kapanır. Büyük pencere Steam Deck'te kullanılamaz.
 3. <https://steamcommunity.com/dev/apikey> adresinden ücretsiz bir **Steam Web API anahtarı** al (alan adına herhangi bir şey yazabilirsin, örn. `localhost`) ve ayarlara yapıştır.
 4. Hesabını ekle: Steam profil bağlantını, özel URL adını ya da 17 haneli Steam ID'ni yaz.
@@ -263,6 +323,17 @@ Tüm kısayollar ayarlardan değiştirilebilir. Kompakt mod ve yenilemenin varsa
 | Telefon sayfası açılmıyor | Telefonun aynı Wi-Fi'da olsun ve güvenlik duvarında HundoHunter'a (özel ağlar) izin ver. |
 | Discord paylaşımları gelmiyor | Ayarlar'daki <b>Test gönder</b>'i dene; webhook adresinin tam olduğunu ve kanalın hâlâ var olduğunu kontrol et. |
 
+
+## 💬 Discord
+
+<p align="center"><img src="docs/hundos/moon_head.png" height="56"></p>
+
+Diğer avcılarla (ve Hundolarla) takılmaya gel. İpuçları, %100 gösterileri, hata bildirimleri ve yeni sürüm haberleri.
+
+<p align="center">
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Discord%27a_kat%C4%B1l-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
 ## 💝 HundoHunter'a destek ol
 
 <p align="center"><img src="docs/hundos/idol_head.png" height="56"></p>
@@ -296,7 +367,7 @@ HundoHunter ücretsiz ve sevgiyle yapıldı. Bir hundoyu bitirmene yardım ettiy
 
 HundoHunter bağımsız bir hayran projesidir; **Valve Corporation veya Steam ile bağlantısı yoktur**. Steam ve Steam logosu Valve Corporation'ın ticari markalarıdır. Oyun ve başarım verileri Steam Web API üzerinden alınır.
 
-Hundolar ve tüm tema çizimleri HundoHunter için yapılmış özgün vektör çizimlerdir. "Press Start 2P" yazı tipi: CodeMan38, SIL Open Font License 1.1. "Mr Dafoe" yazı tipi: Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Simgeler: Pictogrammers'ın Material Design Icons seti, Apache License 2.0. Üç piksel tema, HundoHunter için çizilmiş özgün piksel sanattır.
+Hundolar ve tüm tema çizimleri HundoHunter için yapılmış özgün çizimlerdir. "Press Start 2P" yazı tipi: CodeMan38, SIL Open Font License 1.1. "Mr Dafoe" yazı tipi: Alejandro Paul (Sudtipos), SIL Open Font License 1.1. Simgeler: Pictogrammers'ın Material Design Icons seti, Apache License 2.0. Üç piksel tema, HundoHunter için çizilmiş özgün piksel sanattır.
 
 <p align="center">
   💖 ile yapan: <b>Wavemint</b><br>

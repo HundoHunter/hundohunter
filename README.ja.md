@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/download-v4.2.0-ff7aa8?style=for-the-badge" alt="download"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/download-v4.3.0-ff7aa8?style=for-the-badge" alt="download"></a>
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-3ce0d0?style=for-the-badge" alt="Windows | Linux | macOS">
   <img src="https://img.shields.io/badge/Steam-achievements-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam">
   <img src="https://img.shields.io/badge/languages-12-b48cff?style=for-the-badge" alt="12">
-  <img src="https://img.shields.io/badge/35%20%E3%83%86%E3%83%BC%E3%83%9E-ffb86b?style=for-the-badge" alt="35">
+  <img src="https://img.shields.io/badge/40%2B%20%E3%83%86%E3%83%BC%E3%83%9E-ffb86b?style=for-the-badge" alt="40+">
 </p>
 
 <p align="center">
@@ -28,7 +29,52 @@
   <img src="docs/hundos/group.png" alt="Hundos" width="100%">
 </p>
 
-## 🆕 v4.2 の新機能
+## 🆕 v4.3 の新機能
+
+<h3>🏅 ハンターハブとトロフィーケース</h3>
+
+<p align="center">
+  <img src="docs/img/cabinet_en.png" alt="Trophy cabinet" width="100%">
+</p>
+
+<ul>
+<li><b>ハンターハブ</b>：ランク、Wrapped、シーズンイベント、ウィークリークエスト、対決、プランナー、バッジ、ワードローブ、年間ヒートマップを、大きいウィンドウの1つのタブにまとめました。</li>
+<li><b>トロフィーケース</b>：100%を達成したゲームごとにライトアップされた台座が並び、トロフィーの色はそのゲームで一番レアな実績で決まります。日付・レア度・名前で並べ替え、トロフィーをクリックするとその瞬間のスクリーンショットが開き、ケース全体を画像として保存できます。</li>
+</ul>
+
+<h3>🛡 チート対策</h3>
+
+<table>
+<tr>
+<td width="58%" valign="top"><img src="docs/img/cheat_en.png" alt="Cheat protection" width="100%"></td>
+<td valign="top">本当の実績ハントは何時間、何日にもわたるものです。あるゲームのほぼすべての実績が数分のうちに解除されていた場合（実績解除ツール）、そのゲームはスコア・100%数・バッジ・連続記録・Wrapped に含まれなくなり、フレンドにも同じルールが適用されます。ゲームページ、ゲーム一覧、ライブラリ、HUD に ⚠ の注記が表示されるので理由がわかります。</td>
+</tr>
+</table>
+
+<h3>💬 Discord に参加しよう</h3>
+
+HundoHunter の Discord サーバーができました！100%を自慢したり、質問したり、不具合を報告したり、新バージョンの情報をいち早く受け取れます。<b>設定 → コミュニティ</b> からワンクリックで、またはここから参加できます：
+
+<p align="center">
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Discord_%E3%81%AB%E5%8F%82%E5%8A%A0-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+<h3>✨ ほかにも</h3>
+
+<ul>
+<li><b>シリーズを制覇</b>：ゲームをクリックすると同じシリーズのほかの作品が、あなたの進捗または現在のストア価格と一緒に表示されます。</li>
+<li><b>今夜は何をやる？</b> 1〜3時間を選ぶと、自分のペースで取れる実績のプランが出ます。<b>積みゲー</b>タブは100%までの残り時間順に並べます。</li>
+<li>進行型実績（32/50 など）の<b>周回カウンター</b>：このセッションの進み具合と、あとどれくらいかかるかの目安。</li>
+<li><b>フレンド対決</b>：1つのゲームで7日間の実績レース。フレンドのスコアはプレイしたすべてのゲームが対象になり、最大250人まで。</li>
+<li><b>Twitch 予想</b>：「この配信中にターゲットは解除される？」視聴者は <code>!yes</code> / <code>!no</code> で投票し、OBS オーバーレイにリアルタイムで表示されます。</li>
+<li><b>Hundo のワードローブ</b>：9種類のアクセサリー。ランク、100%、ウィークリークエスト、<b>シーズンイベント</b>（ハロウィン、冬のお祭り、春の花、夏休み）で解放されます。</li>
+<li><b>マップタブ</b>（<code>Ctrl</code> + <code>7</code>）：多くのオープンワールドゲーム向けのインタラクティブな収集物マップと100%チェックリスト。そのほかのゲームもワンクリックで攻略を検索できます。</li>
+<li><b>AI サービスが増えました</b>：Gemini と OpenAI に加えて、Anthropic Claude、Groq、OpenRouter、DeepSeek、Mistral、xAI、ローカルの Ollama。</li>
+<li><b>新しいテーマ</b>：昔のアニメ（1930年代風のセピアの海）とブロックワールド（レイトレーシングのボクセル風景）。ガラス系テーマも描き直しました。</li>
+</ul>
+
+<details>
+<summary><b>以前：v4.2 で追加されたもの</b></summary>
 
 <h3>🎁 あなたの1年、あなたのランク</h3>
 
@@ -76,6 +122,8 @@
 <li>設定から <b>ワンクリック更新</b>、全テーマでアニメーションがよりなめらかに。</li>
 </ul>
 
+</details>
+
 ## 🕹️ 新しいピクセルテーマ3種
 
 すべて手描きのピクセルアート。数秒ごとにループする小さな物語があります。
@@ -119,6 +167,18 @@
 <td>
 <b>守護者。</b> 手遅れになる前に<b>取り逃がし注意の実績</b>を知らせ（AI による検出）、<b>隠し実績をぼかして</b>ネタバレを防ぎます。
 <br><br><i>"気をつけて。この章を出たら、そのトロフィーは永遠に消えるわ。"</i>
+</td>
+</tr>
+</table>
+
+そして最新の Hundo、Woof テーマから：
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>忠実な相棒。</b>フランクは<b>フレンド</b>を見守っています。スコアや100%、あなたが始めた<b>対決</b>まで。知り合いがレア実績を解除すると、真っ先に耳をピンと立てます。
+<br><br><i>"ワン！フレンドがダイヤトロフィーを取ったよ……対決する？"</i>
 </td>
 </tr>
 </table>
@@ -202,7 +262,7 @@
 
 ゲームを100%にすると **+50 ボーナス**。ランクを上げよう：ルーキー → ブロンズハンター → シルバーハンター → ゴールドハンター → サファイアマスター → ダイヤモンドマスター → **レジェンド**。
 
-## 🎨 35種類のテーマ（と、いくつかの秘密）
+## 🎨 40種類以上のテーマ（と、いくつかの秘密）
 
 ほとんどのテーマはアニメーション付き。ハンドたちは **ネコ**、**ムーンライト**、**ネオンリズム**、**ゴシックプリンセス** のテーマに住んでいて、マスコットの友だちもいます。**自分の背景画像**をテーマと一緒に、または単独で設定することもできます。
 
@@ -216,8 +276,8 @@
 
 1. 🪟 **Windows:** [最新リリース](../../releases/latest)から **HundoHunter.zip** をダウンロードし、好きな場所に展開します。
 2. `HundoHunter.exe` を実行します。ほかに何もインストールする必要はありません：.NET を含む単一ファイルです。<br>*アプリが署名されていないため、Windows に「Windows によって PC が保護されました」と表示されることがあります。**詳細情報 → 実行** をクリックしてください。*
-   - 🐧 **Linux：** `HundoHunter-4.2.0-linux-x64.tar.gz` をダウンロードして展開し、`./install.sh` を実行します（アプリメニューに HundoHunter が追加されます）。X11 セッションで最もよく動作します。Wayland ではショートカットと最前面表示はデスクトップ環境によります。
-   - 🍎 **macOS：** お使いの Mac に合った zip（M1〜M4 は `AppleSilicon`、それ以前の Mac は `Intel`）をダウンロードして展開し、`HundoHunter.app` をアプリケーションに移動します。アプリは署名されていないため、初回は右クリックして **開く** を選んでください。
+   - 🐧 **Linux：** `HundoHunter-4.3.0-linux-x64.tar.gz` をダウンロードして展開し、`./install.sh` を実行します（アプリメニューに HundoHunter が追加されます）。X11 セッションで最もよく動作します。Wayland ではショートカットと最前面表示はデスクトップ環境によります。
+   - 🍎 **macOS：** お使いの Mac に合った zip（M1〜M4 は `AppleSilicon`、それ以前の Mac は `Intel`）をダウンロードして展開し、`HundoHunter.app` をアプリケーションに移動します。アプリは署名されていないため、初回は右クリックして **開く** を選んでください。 macOS で「アプリが壊れている」「開けません」と表示された場合は、ターミナルを開いて <code>xattr -cr /Applications/HundoHunter.app</code> を一度実行してください。
    - 🎮 **Steam Deck：** Linux 版を使ってください。ゲームモードでは小さな HUD がゲームの上に表示され、コントローラーで切り替えられます。大きなウィンドウは Steam Deck では使えません。
 3. <https://steamcommunity.com/dev/apikey> で無料の **Steam Web API キー** を取得し（ドメイン名は何でも OK、例：`localhost`）、設定に貼り付けます。
 4. アカウントを追加：Steam プロフィールのリンク、カスタム URL 名、または17桁の Steam ID を入力します。
@@ -263,6 +323,17 @@
 | スマホページが開かない | スマホを同じ Wi-Fi に接続し、ファイアウォールで HundoHunter を許可してください（プライベートネットワーク）。 |
 | Discord に投稿されない | 設定の<b>テスト送信</b>を使い、Webhook URL が完全か、チャンネルが存在するか確認してください。 |
 
+
+## 💬 Discord
+
+<p align="center"><img src="docs/hundos/moon_head.png" height="56"></p>
+
+ほかのハンター（と Hundo たち）と一緒に遊びにきてね。攻略のコツ、100%自慢、不具合報告、新バージョンのお知らせ。
+
+<p align="center">
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Discord_%E3%81%AB%E5%8F%82%E5%8A%A0-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
 ## 💝 HundoHunter を応援する
 
 <p align="center"><img src="docs/hundos/idol_head.png" height="56"></p>
@@ -296,7 +367,7 @@ HundoHunter は無料で、愛情を込めて作られています。hundo 達�
 
 HundoHunter は独立したファンプロジェクトであり、**Valve Corporation および Steam とは一切関係ありません**。Steam および Steam ロゴは Valve Corporation の商標です。ゲームと実績のデータは Steam Web API から取得しています。
 
-ハンドたちとすべてのテーマのイラストは、HundoHunter のために描かれたオリジナルのベクター画像です。「Press Start 2P」フォント：CodeMan38、SIL Open Font License 1.1。「Mr Dafoe」フォント：Alejandro Paul (Sudtipos)、SIL Open Font License 1.1。アイコン：Pictogrammers の Material Design Icons、Apache License 2.0。 3つのピクセルテーマは HundoHunter のために描かれたオリジナルのピクセルアートです。
+ハンドたちとすべてのテーマのイラストは、HundoHunter のために描かれたオリジナルのイラストです。「Press Start 2P」フォント：CodeMan38、SIL Open Font License 1.1。「Mr Dafoe」フォント：Alejandro Paul (Sudtipos)、SIL Open Font License 1.1。アイコン：Pictogrammers の Material Design Icons、Apache License 2.0。 3つのピクセルテーマは HundoHunter のために描かれたオリジナルのピクセルアートです。
 
 <p align="center">
   💖 を込めて制作： <b>Wavemint</b><br>

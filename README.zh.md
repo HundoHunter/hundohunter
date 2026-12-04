@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/download-v4.2.0-ff7aa8?style=for-the-badge" alt="download"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/download-v4.3.0-ff7aa8?style=for-the-badge" alt="download"></a>
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/Discord-join-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
   <img src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-3ce0d0?style=for-the-badge" alt="Windows | Linux | macOS">
   <img src="https://img.shields.io/badge/Steam-achievements-1b2838?style=for-the-badge&logo=steam&logoColor=white" alt="Steam">
   <img src="https://img.shields.io/badge/languages-12-b48cff?style=for-the-badge" alt="12">
-  <img src="https://img.shields.io/badge/35%20%E4%B8%AA%E4%B8%BB%E9%A2%98-ffb86b?style=for-the-badge" alt="35">
+  <img src="https://img.shields.io/badge/40%2B%20%E4%B8%AA%E4%B8%BB%E9%A2%98-ffb86b?style=for-the-badge" alt="40+">
 </p>
 
 <p align="center">
@@ -28,7 +29,52 @@
   <img src="docs/hundos/group.png" alt="Hundos" width="100%">
 </p>
 
-## 🆕 v4.2 新内容
+## 🆕 v4.3 新功能
+
+<h3>🏅 猎人中心与奖杯陈列柜</h3>
+
+<p align="center">
+  <img src="docs/img/cabinet_en.png" alt="Trophy cabinet" width="100%">
+</p>
+
+<ul>
+<li><b>猎人中心</b>：等级、Wrapped、季节活动、每周任务、对决、规划、徽章、衣橱和年度热力图，都在大窗口的一个标签页里。</li>
+<li><b>奖杯陈列柜</b>：每个 100% 游戏都有自己的灯光展台，奖杯颜色取决于该游戏最稀有的成就。可按日期、稀有度或名称排序，点击奖杯查看当时的截图，还能把整个陈列柜保存为图片。</li>
+</ul>
+
+<h3>🛡 防作弊</h3>
+
+<table>
+<tr>
+<td width="58%" valign="top"><img src="docs/img/cheat_en.png" alt="Cheat protection" width="100%"></td>
+<td valign="top">真正的成就狩猎会分散在数小时乃至数天内。如果一款游戏几乎所有成就都在几分钟内解锁（成就解锁工具），该游戏将不再计入分数、100% 数量、徽章、连续记录和 Wrapped，好友也适用同样的规则。游戏页面、游戏列表、游戏库和 HUD 会显示 ⚠ 提示，让你知道原因。</td>
+</tr>
+</table>
+
+<h3>💬 加入我们的 Discord</h3>
+
+HundoHunter 现在有 Discord 服务器啦！分享你的 100%、寻求帮助、反馈问题，并第一时间获取新版本消息。在 <b>设置 → 社区</b> 中一键加入，或直接点这里：
+
+<p align="center">
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/%E5%8A%A0%E5%85%A5_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+<h3>✨ 还有</h3>
+
+<ul>
+<li><b>补全系列</b>：点击游戏即可查看同系列的其他游戏，显示你的进度或当前商店价格。</li>
+<li><b>今晚玩什么？</b>选择 1–3 小时，按你自己的节奏规划能拿到的成就。<b>待完成</b>标签页按距离 100% 的剩余时间排序。</li>
+<li>进度类成就（如 32/50）的<b>刷取计数器</b>：本次游玩的进度以及大约还剩多久。</li>
+<li><b>好友对决</b>：在一款游戏中进行 7 天成就竞赛。好友分数现在涵盖他们玩过的所有游戏，最多 250 位好友。</li>
+<li><b>Twitch 预测</b>：“目标会在这次直播中解锁吗？”观众用 <code>!yes</code> / <code>!no</code> 投票，在 OBS 叠加层中实时显示。</li>
+<li><b>Hundo 衣橱</b>：9 件配饰，通过等级、100%、每周任务和<b>季节活动</b>（万圣节、冬日庆典、春日花开、暑假）解锁。</li>
+<li><b>地图标签页</b>（<code>Ctrl</code> + <code>7</code>）：许多开放世界游戏的互动收集品地图和 100% 清单，其他游戏也能一键搜索攻略。</li>
+<li><b>更多 AI 服务</b>：除 Gemini 和 OpenAI 外，还支持 Anthropic Claude、Groq、OpenRouter、DeepSeek、Mistral、xAI 或本地 Ollama。</li>
+<li><b>新主题</b>：老式卡通（1930 年代风格的棕褐色大海）和方块世界（光线追踪的体素风景）。玻璃系主题已重新绘制。</li>
+</ul>
+
+<details>
+<summary><b>此前：v4.2 带来的内容</b></summary>
 
 <h3>🎁 你的年度，你的段位</h3>
 
@@ -76,6 +122,8 @@
 <li>设置中 <b>一键更新</b>，所有主题的动画更流畅。</li>
 </ul>
 
+</details>
+
 ## 🕹️ 三款全新像素主题
 
 全部手绘像素画，每款都有一个每隔几秒循环的小故事。
@@ -90,7 +138,7 @@
 
 ## 💖 认识 Hundo 们
 
-Hundo 们是住在 HundoHunter 主题里的小女孩。她们会眨眼、摇摆、摇尾巴，**每当你解锁成就时都会开心地跳起来**。每个人都有自己最喜欢的工作：
+Hundo 们是住在 HundoHunter 主题里的动漫女孩。她们会眨眼、摇摆、摇尾巴，**每当你解锁成就时都会开心地跳起来**。每个人都有自己最喜欢的工作：
 
 <table>
 <tr>
@@ -119,6 +167,18 @@ Hundo 们是住在 HundoHunter 主题里的小女孩。她们会眨眼、摇摆�
 <td>
 <b>守卫者。</b> 她会在为时已晚之前提醒你<b>可错过的成就</b>（AI 辅助检测），并把<b>隐藏成就模糊处理</b>，不让任何剧透。
 <br><br><i>"小心。离开这一章，那个奖杯就永远没了。"</i>
+</td>
+</tr>
+</table>
+
+还有最新的 Hundo，来自 Woof 主题：
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>忠实的伙伴。</b>Frank 帮你盯着<b>好友</b>：他们的分数、他们的 100%，以及你和他们发起的<b>对决</b>。认识的人解锁稀有成就时，他总是第一个竖起耳朵。
+<br><br><i>"汪！你的好友刚拿到钻石奖杯……要对决吗？"</i>
 </td>
 </tr>
 </table>
@@ -202,7 +262,7 @@ Hundo 们是住在 HundoHunter 主题里的小女孩。她们会眨眼、摇摆�
 
 把一款游戏打到 100% 可获得 **+50 奖励分**。一路晋级：新手 → 铜猎人 → 银猎人 → 金猎人 → 蓝宝石大师 → 钻石大师 → **传奇**。
 
-## 🎨 35 个主题（还有几个秘密主题）
+## 🎨 40+ 个主题（还有几个秘密主题）
 
 大多数主题都是动态的。Hundo 们住在 **猫娘**、**月光**、**霓虹节拍** 和 **哥特公主** 主题里，她们还有吉祥物朋友。你甚至可以设置**自己的背景图片**，与主题一起显示或单独显示。
 
@@ -216,8 +276,8 @@ Hundo 们是住在 HundoHunter 主题里的小女孩。她们会眨眼、摇摆�
 
 1. 🪟 **Windows:** 从[最新版本](../../releases/latest)下载 **HundoHunter.zip**，解压到任意位置。
 2. 运行 `HundoHunter.exe`。无需安装其他东西：它是一个内置 .NET 的单文件。<br>*由于应用未签名，Windows 可能会提示“Windows 已保护你的电脑”。点击 **更多信息 → 仍要运行**。*
-   - 🐧 **Linux：** 下载 `HundoHunter-4.2.0-linux-x64.tar.gz`，解压后运行 `./install.sh`（会把 HundoHunter 加入应用菜单）。在 X11 会话中效果最佳；在 Wayland 下，快捷键和置顶取决于你的桌面环境。
-   - 🍎 **macOS：** 下载适合你 Mac 的 zip（M1–M4 选 `AppleSilicon`，旧款 Mac 选 `Intel`），解压后把 `HundoHunter.app` 移到“应用程序”。应用未签名，第一次请右键点击并选择 **打开**。
+   - 🐧 **Linux：** 下载 `HundoHunter-4.3.0-linux-x64.tar.gz`，解压后运行 `./install.sh`（会把 HundoHunter 加入应用菜单）。在 X11 会话中效果最佳；在 Wayland 下，快捷键和置顶取决于你的桌面环境。
+   - 🍎 **macOS：** 下载适合你 Mac 的 zip（M1–M4 选 `AppleSilicon`，旧款 Mac 选 `Intel`），解压后把 `HundoHunter.app` 移到“应用程序”。应用未签名，第一次请右键点击并选择 **打开**。 如果 macOS 提示应用已损坏或无法打开，请打开“终端”并运行一次 <code>xattr -cr /Applications/HundoHunter.app</code>。
    - 🎮 **Steam Deck：** 使用 Linux 版本。在游戏模式下，小 HUD 会显示在游戏上方，并可用手柄切换。Steam Deck 上无法使用大窗口。
 3. 在 <https://steamcommunity.com/dev/apikey> 免费获取 **Steam Web API 密钥**（域名随便填，例如 `localhost`），并粘贴到设置中。
 4. 添加账号：粘贴你的 Steam 个人资料链接、自定义 URL 名称或 17 位 Steam ID。
@@ -263,6 +323,17 @@ Hundo 们是住在 HundoHunter 主题里的小女孩。她们会眨眼、摇摆�
 | 手机页面打不开 | 确认手机连接同一 Wi-Fi，并在防火墙中允许 HundoHunter（专用网络）。 |
 | Discord 没有收到消息 | 在设置中点击<b>发送测试</b>；检查 Webhook 地址是否完整、频道是否仍然存在。 |
 
+
+## 💬 Discord
+
+<p align="center"><img src="docs/hundos/moon_head.png" height="56"></p>
+
+来和其他猎人（还有 Hundo 们）一起玩吧。技巧分享、100% 炫耀、问题反馈和新版本消息。
+
+<p align="center">
+  <a href="https://discord.gg/n39ycKJefj"><img src="https://img.shields.io/badge/%E5%8A%A0%E5%85%A5_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
 ## 💝 支持 HundoHunter
 
 <p align="center"><img src="docs/hundos/idol_head.png" height="56"></p>
@@ -296,7 +367,7 @@ HundoHunter 免费且用心制作。如果它帮你拿下了一个 hundo，可�
 
 HundoHunter 是一个独立的粉丝项目，**与 Valve Corporation 或 Steam 无关**。Steam 及 Steam 标志是 Valve Corporation 的商标。游戏和成就数据来自 Steam Web API。
 
-Hundo 们和所有主题图画都是为 HundoHunter 原创的矢量图。“Press Start 2P”字体：CodeMan38，SIL Open Font License 1.1。“Mr Dafoe”字体：Alejandro Paul (Sudtipos)，SIL Open Font License 1.1。图标来自 Pictogrammers 的 Material Design Icons，Apache License 2.0。 三款像素主题均为专为 HundoHunter 绘制的原创像素画。
+Hundo 们和所有主题图画都是为 HundoHunter 原创的插画。“Press Start 2P”字体：CodeMan38，SIL Open Font License 1.1。“Mr Dafoe”字体：Alejandro Paul (Sudtipos)，SIL Open Font License 1.1。图标来自 Pictogrammers 的 Material Design Icons，Apache License 2.0。 三款像素主题均为专为 HundoHunter 绘制的原创像素画。
 
 <p align="center">
   用 💖 制作： <b>Wavemint</b><br>
