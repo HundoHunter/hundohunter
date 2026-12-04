@@ -171,6 +171,18 @@ The Hundos are the anime girls who live in HundoHunter's themes. They blink, swa
 </tr>
 </table>
 
+And the newest Hundo, from the Woof theme:
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>The loyal buddy.</b> Frank keeps an eye on your <b>friends</b>: their scores, their 100%s and the <b>duels</b> you start with them. When someone you know unlocks a rare one, his ears perk up first.
+<br><br><i>"Woof! Your friend just got a diamond trophy... duel?"</i>
+</td>
+</tr>
+</table>
+
 And their two little mascot friends:
 
 <table>

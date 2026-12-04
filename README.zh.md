@@ -171,6 +171,18 @@ Hundo 们是住在 HundoHunter 主题里的动漫女孩。她们会眨眼、摇�
 </tr>
 </table>
 
+还有最新的 Hundo，来自 Woof 主题：
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>忠实的伙伴。</b>Frank 帮你盯着<b>好友</b>：他们的分数、他们的 100%，以及你和他们发起的<b>对决</b>。认识的人解锁稀有成就时，他总是第一个竖起耳朵。
+<br><br><i>"汪！你的好友刚拿到钻石奖杯……要对决吗？"</i>
+</td>
+</tr>
+</table>
+
 还有她们的两位吉祥物小伙伴：
 
 <table>

@@ -171,6 +171,18 @@ Die Hundos sind die Anime-Mädchen, die in den Themes von HundoHunter wohnen. Si
 </tr>
 </table>
 
+Und der neueste Hundo, aus dem Woof-Theme:
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>Der treue Kumpel.</b> Frank behält deine <b>Freunde</b> im Blick: ihre Punkte, ihre 100% und die <b>Duelle</b>, die du mit ihnen startest. Schaltet jemand, den du kennst, etwas Seltenes frei, spitzt er als Erster die Ohren.
+<br><br><i>"Wuff! Dein Freund hat gerade eine Diamant-Trophäe geholt... Duell?"</i>
+</td>
+</tr>
+</table>
+
 Und ihre zwei kleinen Maskottchen-Freunde:
 
 <table>

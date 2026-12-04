@@ -171,6 +171,18 @@ Hundolar, HundoHunter'ın temalarında yaşayan anime kızlarıdır. Göz kırpa
 </tr>
 </table>
 
+Ve en yeni Hundo, Woof temasından:
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>Sadık dost.</b> Frank <b>arkadaşlarına</b> göz kulak olur: puanları, %100'leri ve onlarla başlattığın <b>düellolar</b>. Tanıdığın biri nadir bir başarım açınca kulaklarını ilk o diker.
+<br><br><i>"Hav! Arkadaşın az önce elmas kupa aldı... düello?"</i>
+</td>
+</tr>
+</table>
+
 Ve iki küçük maskot arkadaşları:
 
 <table>

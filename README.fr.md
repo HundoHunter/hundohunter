@@ -171,6 +171,18 @@ Les Hundos sont les filles anime qui vivent dans les thèmes de HundoHunter. Ell
 </tr>
 </table>
 
+Et le tout dernier Hundo, du thème Woof :
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>Le copain fidèle.</b> Frank garde un œil sur tes <b>amis</b> : leurs scores, leurs 100 % et les <b>duels</b> que tu lances avec eux. Quand quelqu'un que tu connais débloque un succès rare, c'est lui qui dresse les oreilles en premier.
+<br><br><i>"Ouaf ! Ton ami vient d'avoir un trophée diamant... un duel ?"</i>
+</td>
+</tr>
+</table>
+
 Et leurs deux petites mascottes :
 
 <table>

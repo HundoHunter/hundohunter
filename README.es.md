@@ -171,6 +171,18 @@ Las Hundos son las chicas anime que viven en los temas de HundoHunter. Parpadean
 </tr>
 </table>
 
+Y el Hundo más nuevo, del tema Woof:
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>El amigo fiel.</b> Frank vigila a tus <b>amigos</b>: sus puntuaciones, sus 100% y los <b>duelos</b> que empiezas con ellos. Cuando alguien que conoces consigue un logro raro, él es el primero en levantar las orejas.
+<br><br><i>"¡Guau! Tu amigo acaba de conseguir un trofeo de diamante... ¿duelo?"</i>
+</td>
+</tr>
+</table>
+
 Y sus dos pequeñas mascotas amigas:
 
 <table>

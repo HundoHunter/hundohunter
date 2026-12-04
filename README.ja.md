@@ -171,6 +171,18 @@ HundoHunter の Discord サーバーができました！100%を自慢したり�
 </tr>
 </table>
 
+そして最新の Hundo、Woof テーマから：
+
+<table>
+<tr>
+<td width="200" align="center"><img src="docs/hundos/woof.png" width="180" alt="Frank"><br><b>Frank</b></td>
+<td>
+<b>忠実な相棒。</b>フランクは<b>フレンド</b>を見守っています。スコアや100%、あなたが始めた<b>対決</b>まで。知り合いがレア実績を解除すると、真っ先に耳をピンと立てます。
+<br><br><i>"ワン！フレンドがダイヤトロフィーを取ったよ……対決する？"</i>
+</td>
+</tr>
+</table>
+
 そして2匹の小さなマスコット仲間：
 
 <table>
